@@ -16,7 +16,8 @@ This is a brief overview on how to set up the SymbolicLinkTest repository on you
 scripts = '/Users/leandroledesma/Documents/Github/SymbolicLinkTest'
 
 # Do not include the god awful 'UH-ONR - Documents' into the name
-data = '/Users/leandroledesma/Library/CloudStorage/OneDrive-SharedLibraries-UniversityOfHouston'
+data = '/Users/leandroledesma/Library/CloudStorage/OneDrive-SharedLibraries-UniversityOfHouston/'
+
 
 #######
 ####### This is aumtomatic
