@@ -2,7 +2,7 @@
 
 This is a brief overview on how to set up the SymbolicLinkTest repository on your computer. You will need to do the following:
 
-1. Download GitHub Desktop (google)
+1. Download GitHub Desktop (Google)
 
 2. Pull the GitHub Repository to your local computer. Use the Clone Repository option and paste in  `https://github.com/LeoLedesma237/SymbolicLinkTest`
 
