@@ -31,7 +31,7 @@ cat(first)
 cat(scripts)
 ```
 
-- Next create a `.gitignore` file. Go to the working directory on your scripts `cd` space [your pathway here]. The type this in `touch .gitignore`. Inside of type in `SharePoint1`
+- Next create a `.gitignore` file. Go to the working directory on your scripts `cd` space [your pathway here]. The type this in `touch .gitignore`. Inside of type in `SharePoint1`. If you mess this part you can always type in `git rm --cached SharePoint1` into the terminal. 
 
 - Next, change the name of your SymbolicLink to 'SharePoint1'
 
