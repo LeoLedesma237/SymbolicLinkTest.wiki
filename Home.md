@@ -40,3 +40,19 @@ cat(scripts)
 6. Change the name of your SymbolicLink to 'SharePoint1'
 
 7. Run the R-script
+
+## Other information
+
+Let's say you synced data to another computer as a test but now you want that data gone. Set the working directory for where the OneDrive folders are 
+
+```
+cd /Users/leandroledesma/Library/CloudStorage/
+```
+
+Now delete the folders
+
+```
+sudo rm -r OneDrive-SharedLibraries-UniversityOfHouston
+sudo rm -r OneDrive-UniversityOfHouston
+
+```
