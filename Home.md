@@ -23,7 +23,7 @@ data = '/Users/leandroledesma/Library/CloudStorage/OneDrive-SharedLibraries-Univ
 
 
 #######
-####### This is aumtomatic
+####### This is automatic
 #######
 
 symlin <- paste0("ln -s")
