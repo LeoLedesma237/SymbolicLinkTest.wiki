@@ -1,7 +1,11 @@
 Welcome to the SymbolicLinkTest wiki!
 
 This is a brief overview on how to set up the SymbolicLinkTest repository on your computer. You will need to do the following:
-- Download GitHub Desktop (google)
+
+
+1. Download GitHub Desktop (google)
+
+2. Pull the GitHub Repository to your local computer. Use the Clone Repository option and paste in  `https://github.com/LeoLedesma237/SymbolicLinkTest`
 
 - Next, go to the [SharePoint url](https://uofh.sharepoint.com/sites/times/ONR/Shared%20Documents/Forms/AllItems.aspx) and sync the data to your local computer. You will need to login to OneDrive to do this. 
 
