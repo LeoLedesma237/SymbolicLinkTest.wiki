@@ -7,9 +7,11 @@ This is a brief overview on how to set up the SymbolicLinkTest repository on you
 
 2. Pull the GitHub Repository to your local computer. Use the Clone Repository option and paste in  `https://github.com/LeoLedesma237/SymbolicLinkTest`
 
-3. Next, go to the [SharePoint url](https://uofh.sharepoint.com/sites/times/ONR/Shared%20Documents/Forms/AllItems.aspx) and sync the data to your local computer. You will need to login to OneDrive to do this. 
+3 Download R and RStudio if you haven't already...
 
-4. Create the 'SharePoint1' symbolic link. Use the R snippet below to help you create the link (mainly because the folder name is stupid and can't be renamed), just add in the pathway to where your repository is and the pathway to where your data is located. On Mac, right click on the pathway to copy it over. Afterwards, type each piece into terminal with spaces between them. 
+4. Next, go to the [SharePoint url](https://uofh.sharepoint.com/sites/times/ONR/Shared%20Documents/Forms/AllItems.aspx) and sync the data to your local computer. You will need to login to OneDrive to do this. 
+
+5. Create the 'SharePoint1' symbolic link. Use the R snippet below to help you create the link (mainly because the folder name is stupid and can't be renamed), just add in the pathway to where your repository is and the pathway to where your data is located. On Mac, right click on the pathway to copy it over. Afterwards, type each piece into terminal with spaces between them. 
 
 ```
 # Include SymbolicLinkTest in the name
@@ -36,11 +38,11 @@ cat(first)
 cat(scripts)
 ```
 
-5. Create a `.gitignore` file. Do this by setting your working directory `cd /Users/leandroledesma/Documents/Github/SymbolicLinkTest` then type in `touch .gitignore` into the terminal. When the file is created type 'SharePoint1' inside of it. If you mess this part up you can always type in `git rm --cached SharePoint1` into the terminal. 
+6. Create a `.gitignore` file. Do this by setting your working directory `cd /Users/leandroledesma/Documents/Github/SymbolicLinkTest` then type in `touch .gitignore` into the terminal. When the file is created type 'SharePoint1' inside of it. If you mess this part up you can always type in `git rm --cached SharePoint1` into the terminal. 
 
-6. Change the name of your SymbolicLink to 'SharePoint1'
+7. Change the name of your SymbolicLink to 'SharePoint1'
 
-7. Run the R-script
+8. Run the R-script
 
 ## Other information
 
